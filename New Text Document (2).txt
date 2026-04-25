@@ -1,0 +1,3 @@
+Anonymous user -> placed items in cart -> pressed checkout -> show login form -> user login -> if address is missing -> show address form -> after complete -> save user data -> redirect to checkout
+
+Anonymous user -> placed items in cart -> pressed checkout -> show login form -> user signup -> show address form -> after complete -> save user data -> redirect to checkout
